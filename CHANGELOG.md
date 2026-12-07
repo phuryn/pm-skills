@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **summarize-interview** checks direct quotes against the original speaker’s words and flags supplied quotes that cannot be verified (#59, thanks @mshadmanrahman and @mrortach).
+
 ## v2.3.0 — 2026-11-08
 
 ### pm-execution
