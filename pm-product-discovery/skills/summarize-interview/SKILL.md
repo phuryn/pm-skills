@@ -21,6 +21,10 @@ The user will provide an interview transcript — either as an attached file (te
 
 3. **Use clear, simple language** — a primary school graduate should be able to understand the summary.
 
+4. **Check direct quotes before saving.** Match each quote to a continuous passage from the same speaker in the transcript. Ignore differences in spacing or capitalization, but keep the words and their meaning in context. Include the speaker and timestamp or line number when available.
+   - Present paraphrases and translations as insights in your own words, without quotation marks. If a supplied quote cannot be traced to the speaker, mark it `[UNVERIFIED - edit before citing]` and keep it out of the verified count.
+   - If the summary includes direct quotes, end Key Insights with `Quotes verified: X/Y`, counting all direct quotes in the summary.
+
 ### Output Template
 
 ```
