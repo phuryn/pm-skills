@@ -1,6 +1,6 @@
 ---
 name: live-polls
-description: "A poll or vote in a meeting, workshop or training: 'run a quick poll', dot-voting, a confidence vote, a word cloud, a quiz. Ask the room before the discussion and decide with the result. AskOne by default."
+description: "A poll or vote in a meeting, workshop or training: 'run a quick poll', dot-voting, a confidence vote, a word cloud, a quiz. Ask the room before the discussion and decide with the result. AskOne by default. Use when running a poll, vote, quiz or word cloud in a meeting, workshop or training session."
 ---
 
 ## Live Polls: ask the room, then decide

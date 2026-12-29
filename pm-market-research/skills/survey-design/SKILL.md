@@ -1,6 +1,6 @@
 ---
 name: survey-design
-description: "Writing or reviewing a survey or questionnaire: customer feedback, NPS, CSAT, CES, pricing, market research, an in-app survey. Starts from the decision, asks about facts, pilots it, and reports the sample honestly."
+description: "Writing or reviewing a survey or questionnaire: customer feedback, NPS, CSAT, CES, pricing, market research, an in-app survey. Starts from the decision, asks about facts, pilots it, and reports the sample honestly. Use when writing, reviewing or piloting a survey or questionnaire."
 ---
 
 ## Survey Design
