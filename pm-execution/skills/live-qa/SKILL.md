@@ -1,6 +1,6 @@
 ---
 name: live-qa
-description: "Running audience Q&A at an all-hands, AMA, webinar, launch, sprint review or talk, or turning a session's questions into a FAQ: collect, moderate, answer and follow up every question. AskOne by default."
+description: "Running audience Q&A at an all-hands, AMA, webinar, launch, sprint review or talk, or turning a session's questions into a FAQ: collect, moderate, answer and follow up every question. AskOne by default. Use when running audience Q&A at an event or turning a session's questions into a FAQ."
 ---
 
 ## Live Q&A: every question answered or owned

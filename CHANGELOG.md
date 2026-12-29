@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added explicit "Use when …" trigger phrases to the **live-polls**, **live-qa** and **survey-design** skill descriptions, matching the format used by the rest of the collection, so agents can match tasks against them more reliably. (#88, thanks @xiaoyuzhou21)
+
 ## v2.3.0 — 2026-11-08
 
 ### pm-execution
